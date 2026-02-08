@@ -1,18 +1,31 @@
 # Real-Time Object Avoidance Drone
 
 ## Overview
-This project demonstrates a real-time object avoidance system for a drone using ultrasonic sensors and Arduino. The system detects obstacles and adjusts the drone's movement to avoid collisions.
+This project implements a real-time obstacle avoidance mechanism for a drone using an Arduino microcontroller and ultrasonic sensors. The system continuously monitors the distance to nearby objects and dynamically alters the drone’s motion to prevent collisions.
+
+## Problem Statement
+Autonomous drones operating in unknown environments are prone to collisions due to sudden obstacles. This project addresses the challenge of enabling basic real-time obstacle detection and avoidance using low-cost sensors and embedded control logic.
 
 ## Components Used
-- Arduino (Uno/Nano)
+- Arduino Uno/Nano
 - Ultrasonic Sensor (HC-SR04)
-- Motors and motor driver
+- DC Motors with motor driver
 - Power supply
 
-## Working Principle
-Ultrasonic sensors measure distance to obstacles. Based on a predefined threshold, the Arduino processes the data and controls the motors to change direction and avoid obstacles.
+## System Working
+The ultrasonic sensor measures the distance to obstacles by transmitting and receiving ultrasonic pulses. The Arduino calculates the distance based on the echo time.  
+If the measured distance falls below a predefined threshold, the control logic triggers corrective motor actions such as stopping or changing direction to avoid collision.
+
+## Key Learnings
+- Interfacing ultrasonic sensors with microcontrollers
+- Real-time decision making using embedded C
+- Threshold-based control logic
+- Debugging sensor noise and timing issues
 
 ## Future Improvements
-- Sensor fusion for better accuracy
-- PID-based control
-- Integration with GPS or vision sensors
+- Implementing PID-based motion control
+- Using multiple sensors for better spatial awareness
+- Integrating IMU or vision-based obstacle detection
+
+This project was developed as part of a hands-on learning initiative to strengthen embedded systems and real-time control concepts.
+
